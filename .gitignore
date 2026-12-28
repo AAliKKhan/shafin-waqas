@@ -1,0 +1,11 @@
+# Arduino / build artifacts
+automatic_light_esp32/build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
